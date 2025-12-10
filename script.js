@@ -16,11 +16,19 @@ function add(){
     dialog.showModal();
 }
 
-function Book(title, author,page,yes){
-    this.title = title;
-    this.author = author;
-    this.page= page;
-    this.read = yes;
+// function Book(title, author,page,yes){
+//     this.title = title;
+//     this.author = author;
+//     this.page= page;
+//     this.read = yes;
+// }
+class Book{
+    constructor (title,author,page,yes){
+        this.title = title
+        this.author = author
+        this.page = page
+        this.yes = yes
+    }
 }
 function showbooks(){
     the_show.innerHTML = ""; // Clear previous content
